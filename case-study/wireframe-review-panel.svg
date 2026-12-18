@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <rect width="900" height="540" fill="#ffffff"/>
+  <text x="20" y="28" font-size="16" font-weight="bold" fill="#1F3864">Wireframe: Task review panel (low fidelity)</text>
+
+  <!-- Panel frame -->
+  <rect x="20" y="45" width="860" height="470" fill="#fafafa" stroke="#555" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="20" y="45" width="860" height="48" fill="#e8edf5" stroke="#555"/>
+  <text x="36" y="75" font-weight="bold">Task: "Rename user model and update usages"</text>
+  <text x="520" y="75" fill="#333">6 files changed | 2 accepted | 1 rejected | 3 pending</text>
+
+  <!-- File list -->
+  <rect x="20" y="93" width="250" height="372" fill="#ffffff" stroke="#555"/>
+  <text x="34" y="118" font-weight="bold">Changed files</text>
+  <rect x="30" y="128" width="230" height="40" fill="#dbe7fb" stroke="#1F3864"/>
+  <text x="40" y="146">models/user.py</text><text x="40" y="162" fill="#555" font-size="11">edited  +12 -4   [pending]</text>
+  <rect x="30" y="174" width="230" height="40" fill="#fff" stroke="#999"/>
+  <text x="40" y="192">api/routes.py</text><text x="40" y="208" fill="#555" font-size="11">edited  +5 -5   [accepted]</text>
+  <rect x="30" y="220" width="230" height="40" fill="#fff" stroke="#999"/>
+  <text x="40" y="238">tests/test_user.py</text><text x="40" y="254" fill="#555" font-size="11">edited  +8 -8   [accepted]</text>
+  <rect x="30" y="266" width="230" height="40" fill="#fff" stroke="#999"/>
+  <text x="40" y="284">utils/legacy.py</text><text x="40" y="300" fill="#555" font-size="11">deleted  -30   [rejected]</text>
+  <text x="40" y="330" fill="#777">... 2 more files</text>
+
+  <!-- Files read -->
+  <rect x="30" y="345" width="230" height="110" fill="#fafafa" stroke="#bbb" stroke-dasharray="4"/>
+  <text x="40" y="365" font-weight="bold">Files the assistant read (9)</text>
+  <text x="40" y="385" fill="#555" font-size="11">models/user.py</text>
+  <text x="40" y="401" fill="#555" font-size="11">api/routes.py</text>
+  <text x="40" y="417" fill="#555" font-size="11">docs/schema.md</text>
+  <text x="40" y="440" fill="#1F3864" font-size="11">Show all</text>
+
+  <!-- Diff area -->
+  <rect x="270" y="93" width="610" height="372" fill="#ffffff" stroke="#555"/>
+  <text x="284" y="118" font-weight="bold">models/user.py</text>
+  <rect x="284" y="130" width="582" height="40" fill="#fff8d6" stroke="#c9a800"/>
+  <text x="294" y="147" font-weight="bold" font-size="12">Why this change? (AI explanation)</text>
+  <text x="294" y="163" font-size="12" fill="#333">Renames the class to match the new naming rule and updates its two helper methods.</text>
+
+  <rect x="284" y="182" width="285" height="210" fill="#fdeeee" stroke="#c88"/>
+  <text x="294" y="200" font-size="12" font-weight="bold">Before</text>
+  <text x="294" y="224" font-size="12" font-family="Courier, monospace">class User:</text>
+  <text x="294" y="244" font-size="12" font-family="Courier, monospace">  def get_name(self):</text>
+  <text x="294" y="264" font-size="12" font-family="Courier, monospace">    ...</text>
+
+  <rect x="581" y="182" width="285" height="210" fill="#eefaee" stroke="#8c8"/>
+  <text x="591" y="200" font-size="12" font-weight="bold">After</text>
+  <text x="591" y="224" font-size="12" font-family="Courier, monospace">class Account:</text>
+  <text x="591" y="244" font-size="12" font-family="Courier, monospace">  def get_display_name(self):</text>
+  <text x="591" y="264" font-size="12" font-family="Courier, monospace">    ...</text>
+
+  <!-- Buttons -->
+  <rect x="284" y="408" width="110" height="36" rx="4" fill="#2e7d32"/>
+  <text x="305" y="431" fill="#fff" font-weight="bold">Accept file</text>
+  <rect x="404" y="408" width="110" height="36" rx="4" fill="#fff" stroke="#c62828" stroke-width="2"/>
+  <text x="424" y="431" fill="#c62828" font-weight="bold">Reject file</text>
+  <rect x="700" y="408" width="166" height="36" rx="4" fill="#c62828"/>
+  <text x="716" y="431" fill="#fff" font-weight="bold">Undo whole task</text>
+
+  <!-- Footer note -->
+  <text x="36" y="490" fill="#555" font-size="12">Footer: "Flag this explanation as wrong"  |  Panel stays open after restart for 7 days</text>
+</svg>

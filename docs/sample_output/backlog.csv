@@ -1,0 +1,9 @@
+rank,theme,reach,impact,confidence,effort,rice,sources
+1,Setup & Onboarding,5,2.4,1.0,2.0,6.0,4
+2,Trust & Review of AI Changes,5,3.2,1.0,4.0,4.0,4
+3,Privacy & Permissions,4,3.5,1.0,4.0,3.5,3
+4,Speed & Indexing,6,2.5,1.0,5.0,3.0,4
+5,Suggestion Accuracy,5,3.2,1.0,6.0,2.67,4
+6,Cost & Limits,3,2.33,1.0,3.0,2.33,3
+7,Codebase Understanding,6,2.83,1.0,8.0,2.12,5
+8,IDE & Tool Integration,4,2.5,1.0,5.0,2.0,4
