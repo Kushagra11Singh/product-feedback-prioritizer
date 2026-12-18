@@ -1,0 +1,43 @@
+id,date,source,user_type,text,severity
+1,2026-09-02,forum,solo_developer,"Assistant loses context in a large repo and suggests code that ignores our project structure",4
+2,2026-09-03,support_ticket,team_lead,"It cannot follow how modules connect across files in our monorepo",3
+3,2026-09-05,survey,enterprise_dev,"Needs a better understanding of the whole codebase, answers only fit the open file",3
+4,2026-09-07,interview,solo_developer,"I keep re-explaining my repository layout in every new chat",2
+5,2026-09-09,forum,student,"Suggested a function that does not exist, it just made up an API",4
+6,2026-09-10,support_ticket,enterprise_dev,"Generated code was wrong for our framework version and used deprecated calls",3
+7,2026-09-12,survey,team_lead,"Too many incorrect suggestions, I spend more time fixing than writing",3
+8,2026-09-14,github_issue,solo_developer,"The model hallucinates package names that are outdated",3
+9,2026-09-15,interview,team_lead,"I cannot tell what the AI changed, I need a clear diff to review before accepting",4
+10,2026-09-17,forum,student,"No easy way to undo a multi-file edit made by the agent",3
+11,2026-09-18,survey,enterprise_dev,"We do not trust agent edits without a way to verify and approve each step",4
+12,2026-09-20,support_ticket,solo_developer,"Please explain why it made this change so I can review it faster",2
+13,2026-09-21,forum,solo_developer,"Indexing my project takes forever and the editor freezes",3
+14,2026-09-22,github_issue,enterprise_dev,"Responses are slow on big files, lots of waiting",2
+15,2026-09-24,survey,student,"Lag when typing while the assistant is working",2
+16,2026-09-25,support_ticket,team_lead,"Timeout errors during long agent tasks",3
+17,2026-09-26,interview,student,"Setup was confusing, I could not get it working the first time",3
+18,2026-09-28,forum,student,"Installation docs are out of date, getting started took a whole evening",2
+19,2026-09-29,survey,solo_developer,"No tutorial for new users, I did not know what to try first",2
+20,2026-09-30,support_ticket,team_lead,"Onboarding my team of eight was painful, each person had to configure setup alone",3
+21,2026-10-01,github_issue,enterprise_dev,"The VS Code extension conflicts with another plugin and breaks formatting",3
+22,2026-10-02,forum,solo_developer,"Wish it worked inside the terminal and with JetBrains too",2
+23,2026-10-04,survey,team_lead,"Need integration with our GitHub pull request flow",3
+24,2026-10-05,support_ticket,enterprise_dev,"Cannot connect it to our CI pipeline",2
+25,2026-10-06,forum,student,"Is my private code used for training? The privacy policy is unclear",3
+26,2026-10-08,interview,enterprise_dev,"Our security team blocks us, we need clear data controls and compliance details",4
+27,2026-10-09,support_ticket,team_lead,"The agent can read secrets and API keys in the repo, we need permission controls",4
+28,2026-10-11,survey,solo_developer,"Pricing is too high for hobby use",2
+29,2026-10-12,forum,student,"Hit the usage limit in two days, credits run out too fast",3
+30,2026-10-14,support_ticket,team_lead,"Hard to predict monthly cost for a team, price changes confuse us",2
+31,2026-10-15,survey,solo_developer,"Dark theme for the chat panel please",1
+32,2026-10-16,forum,student,"Would love a fun mascot",1
+33,2026-10-18,github_issue,enterprise_dev,"It forgot earlier instructions and lost track of our project structure in a long session",3
+34,2026-10-19,interview,team_lead,"Cannot see which files it read, hard to review and trust the answer",3
+35,2026-10-20,survey,solo_developer,"Generated tests were wrong and did not compile",3
+36,2026-10-22,support_ticket,student,"Extension takes a long time to start and the editor freezes on large projects",3
+37,2026-10-23,forum,solo_developer,"Docs do not cover how to use it on an existing project",2
+38,2026-10-25,survey,enterprise_dev,"Slow indexing every time I switch branches",2
+39,2026-10-26,interview,team_lead,"Permissions to restrict what the agent may edit would let us adopt it",3
+40,2026-10-28,support_ticket,student,"The assistant understands my codebase well at first, then gets confused after many files",2
+41,2026-10-31,survey,,"",2
+42,2026-11-01,forum,student,"Dark theme please",9

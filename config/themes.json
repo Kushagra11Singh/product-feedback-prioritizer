@@ -1,0 +1,10 @@
+{
+  "Codebase Understanding": ["large repo", "codebase", "repository", "context", "monorepo", "project structure", "across files", "lost track"],
+  "Suggestion Accuracy": ["wrong", "incorrect", "hallucinat", "made up", "does not exist", "compile", "outdated", "deprecated"],
+  "Trust & Review of AI Changes": ["review", "diff", "undo", "revert", "trust", "verify", "approve", "explain"],
+  "Speed & Indexing": ["slow", "lag", "indexing", "timeout", "freez", "takes forever", "waiting"],
+  "Setup & Onboarding": ["setup", "install", "onboarding", "getting started", "first time", "tutorial", "docs"],
+  "IDE & Tool Integration": ["plugin", "extension", "vs code", "jetbrains", "terminal", "github", "pull request", "pipeline", "integration"],
+  "Privacy & Permissions": ["privacy", "permission", "secret", "api key", "private code", "data control", "compliance"],
+  "Cost & Limits": ["pricing", "price", "cost", "limit", "credits", "expensive"]
+}
